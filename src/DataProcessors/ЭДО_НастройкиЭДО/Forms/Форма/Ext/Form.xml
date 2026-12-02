@@ -312,7 +312,7 @@
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Проверять коды маркировки перед отправкой (1 - да, 0 - нет)</v8:content>
+											<v8:content>Проверять коды маркировки перед отправкой</v8:content>
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
@@ -330,7 +330,7 @@
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Заполнять ГТД из номенклатуры при пустой серии (1 - да, 0 - нет)</v8:content>
+											<v8:content>Заполнять ГТД из номенклатуры при пустой серии</v8:content>
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
@@ -425,7 +425,7 @@
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Автоматическое принятие входящих УПД (1 - да, 0 - нет)</v8:content>
+											<v8:content>Автоматическое принятие входящих УПД</v8:content>
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
@@ -462,7 +462,7 @@
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Автопривязка входящих УПД к поступлениям (1 - да, 0 - нет)</v8:content>
+											<v8:content>Автопривязка входящих УПД к поступлениям</v8:content>
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
@@ -499,7 +499,7 @@
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Общий ящик входящих у всех организаций (Да/пусто)</v8:content>
+											<v8:content>Общий ящик входящих у всех организаций</v8:content>
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
@@ -2704,7 +2704,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Проверять коды маркировки перед отправкой (1 - да, 0 - нет)</v8:content>
+					<v8:content>Проверять коды маркировки перед отправкой</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
@@ -2715,7 +2715,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Заполнять ГТД из номенклатуры при пустой серии (1 - да, 0 - нет)</v8:content>
+					<v8:content>Заполнять ГТД из номенклатуры при пустой серии</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
@@ -2771,7 +2771,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Автоматическое принятие входящих УПД (1 - да, 0 - нет)</v8:content>
+					<v8:content>Автоматическое принятие входящих УПД</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
@@ -2798,7 +2798,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Автопривязка входящих УПД к поступлениям (1 - да, 0 - нет)</v8:content>
+					<v8:content>Автопривязка входящих УПД к поступлениям</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
@@ -2825,7 +2825,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Общий ящик входящих у всех организаций (Да/пусто)</v8:content>
+					<v8:content>Общий ящик входящих у всех организаций</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
