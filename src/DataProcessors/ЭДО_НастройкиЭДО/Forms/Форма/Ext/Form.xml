@@ -1576,6 +1576,16 @@
 									<CommandName>Form.Command.ПроверитьВходВКабинет</CommandName>
 									<ExtendedTooltip name="ПроверитьВходВКабинетРасширеннаяПодсказка" id="4607"/>
 								</Button>
+								<Button name="ПолучитьСейчас" id="4611">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ПолучитьСейчас</CommandName>
+									<ExtendedTooltip name="ПолучитьСейчасРасширеннаяПодсказка" id="4612"/>
+								</Button>
+								<Button name="ОткрытьРасписаниеВыгрузки" id="4613">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ОткрытьРасписаниеВыгрузки</CommandName>
+									<ExtendedTooltip name="ОткрытьРасписаниеВыгрузкиРасширеннаяПодсказка" id="4614"/>
+								</Button>
 
 <InputField name="КаталогСпулаДиадокВеб" id="4566">
 									<DataPath>КаталогСпулаДиадокВеб</DataPath>
@@ -3428,6 +3438,38 @@
 				</v8:item>
 			</ToolTip>
 			<Action>ПроверитьВходВКабинет</Action>
+		</Command>
+
+		<Command name="ПолучитьСейчас" id="4615">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить сейчас</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Забрать входящие из веб-кабинета Диадока по всем включенным ящикам. Нужен вход в кабинет.</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьСейчас</Action>
+		</Command>
+
+		<Command name="ОткрытьРасписаниеВыгрузки" id="4616">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расписание</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расписание автоматической выгрузки: по умолчанию раз в час. Открывается стандартная форма регламентного задания.</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьРасписаниеВыгрузки</Action>
 		</Command>
 </Commands>
 </Form>
