@@ -78,6 +78,7 @@
 			<CommonModule>ЭДО_ОператорПлатформа</CommonModule>
 			<CommonModule>ЭДО_ОператорСБИС</CommonModule>
 			<CommonModule>ЭДО_ОператорДиадок</CommonModule>
+			<CommonModule>ЭДО_ОператорДиадокВеб</CommonModule>
 			<CommonModule>ЭДО_КлючОрганизации</CommonModule>
 		<CommonModule>ЭлектронныеДокументыКлиент</CommonModule>
 		<CommonModule>ОбменСГИСЭПДКлиентПереопределяемый</CommonModule>
