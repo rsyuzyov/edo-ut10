@@ -89,20 +89,40 @@
 									<ContextMenu name="ТекущийСтатусКонтекстноеМеню" id="19"/>
 									<ExtendedTooltip name="ТекущийСтатусРасширеннаяПодсказка" id="20"/>
 								</InputField>
-								<InputField name="СтатусЧЗ" id="249">
-									<DataPath>СтатусЧЗ</DataPath>
-									<ReadOnly>true</ReadOnly>
+								<UsualGroup name="ГруппаЧестныйЗнак" id="321">
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
 											<v8:content>Честный знак</v8:content>
 										</v8:item>
 									</Title>
-									<Width>60</Width>
-									<AutoMaxWidth>false</AutoMaxWidth>
-									<ContextMenu name="СтатусЧЗКонтекстноеМеню" id="250"/>
-									<ExtendedTooltip name="СтатусЧЗРасширеннаяПодсказка" id="251"/>
-								</InputField>
+									<Group>AlwaysHorizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаЧестныйЗнакРасширеннаяПодсказка" id="322"/>
+									<ChildItems>
+									<InputField name="СтатусЧЗ" id="249">
+										<DataPath>СтатусЧЗ</DataPath>
+										<ReadOnly>true</ReadOnly>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Честный знак</v8:content>
+											</v8:item>
+										</Title>
+										<Width>60</Width>
+										<AutoMaxWidth>false</AutoMaxWidth>
+										<ContextMenu name="СтатусЧЗКонтекстноеМеню" id="250"/>
+										<ExtendedTooltip name="СтатусЧЗРасширеннаяПодсказка" id="251"/>
+									</InputField>
+										<Button name="КнГдеПроданыКИЗ" id="323">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.ГдеПроданыКИЗ</CommandName>
+											<ExtendedTooltip name="КнГдеПроданыКИЗРасширеннаяПодсказка" id="324"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
 								<UsualGroup name="ГруппаЗапросАннулирования" id="144">
 									<Title>
 										<v8:item>
@@ -1576,6 +1596,21 @@
 			<Action>АннулироватьОтправку</Action>
 		</Command>
 		<Command name="ОтменитьФиксациюЧЗ" id="275"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Снять фиксацию ЧЗ</v8:content></v8:item></Title><ToolTip><v8:item><v8:lang>ru</v8:lang><v8:content>Подать подписанную заявку на отмену фиксации выбранной отправки в Честном знаке</v8:content></v8:item></ToolTip><Action>ОтменитьФиксациюЧЗ</Action></Command>
+		<Command name="ГдеПроданыКИЗ" id="325">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Где проданы КИЗ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Кому и каким документом уже переданы коды маркировки реализации: по Честному знаку и по другим реализациям базы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ГдеПроданыКИЗ</Action>
+		</Command>
 		<Command name="ПринятьАннулирование" id="140">
 			<Title>
 				<v8:item>
