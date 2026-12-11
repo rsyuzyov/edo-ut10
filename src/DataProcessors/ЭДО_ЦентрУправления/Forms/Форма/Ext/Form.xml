@@ -1378,6 +1378,29 @@
 							<Visible>false</Visible>
 							<ExtendedTooltip name="КнопкаНазадККонтрагентамРасширеннаяПодсказка" id="276"/>
 						</Button>
+						<InputField name="ПолеОтборОператораДокументов" id="996">
+							<DataPath>ОтборОператораДокументов</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Оператор</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Показать в списке только документы, ушедшие через этого оператора ЭДО</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Width>18</Width>
+							<HorizontalStretch>false</HorizontalStretch>
+							<ListChoiceMode>true</ListChoiceMode>
+							<ContextMenu name="ПолеОтборОператораДокументовКонтекстноеМеню" id="997"/>
+							<ExtendedTooltip name="ПолеОтборОператораДокументовРасширеннаяПодсказка" id="998"/>
+							<Events>
+								<Event name="OnChange">ОтборОператораДокументовПриИзменении</Event>
+							</Events>
+						</InputField>
 						<Table name="ТаблицаДокументов" id="155">
 							<DataPath>Документы</DataPath>
 							<CommandBarLocation>Top</CommandBarLocation>
@@ -1524,6 +1547,25 @@
 									<Width>14</Width>
 									<ContextMenu name="ДокСуммаВЭДОКонтекстноеМеню" id="917"/>
 									<ExtendedTooltip name="ДокСуммаВЭДОРасширеннаяПодсказка" id="918"/>
+								</InputField>
+								<InputField name="ДокОператор" id="992">
+									<DataPath>Документы.Оператор</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Оператор</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Через какого оператора ушел документ. Состояние документов Диадока обновляет регламент «сторож исходящих других операторов»; формулировка Диадока - в колонке «Причина».</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Width>12</Width>
+									<ContextMenu name="ДокОператорКонтекстноеМеню" id="993"/>
+									<ExtendedTooltip name="ДокОператорРасширеннаяПодсказка" id="994"/>
 								</InputField>
 								<InputField name="ДокСостояние" id="183">
 									<DataPath>Документы.Состояние</DataPath>
@@ -1859,6 +1901,21 @@
 			</Title>
 			<Type>
 				<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтборОператораДокументов" id="995">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отбор оператора документов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>30</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
 		<Attribute name="ОтборОператор" id="973">
@@ -2268,6 +2325,21 @@
 						<v8:Type>xs:string</v8:Type>
 						<v8:StringQualifiers>
 							<v8:Length>100</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Оператор" id="991">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Оператор</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>30</v8:Length>
 							<v8:AllowedLength>Variable</v8:AllowedLength>
 						</v8:StringQualifiers>
 					</Type>
