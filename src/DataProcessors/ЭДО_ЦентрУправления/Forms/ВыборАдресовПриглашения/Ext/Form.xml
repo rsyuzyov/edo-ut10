@@ -17,6 +17,16 @@
 				<CommandName>Form.Command.Пригласить</CommandName>
 				<ExtendedTooltip name="ПригласитьРасширеннаяПодсказка" id="2"/>
 			</Button>
+			<Button name="Привязать" id="57">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.Привязать</CommandName>
+				<ExtendedTooltip name="ПривязатьРасширеннаяПодсказка" id="58"/>
+			</Button>
+			<Button name="РазорватьСвязь" id="59">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.РазорватьСвязь</CommandName>
+				<ExtendedTooltip name="РазорватьСвязьРасширеннаяПодсказка" id="60"/>
+			</Button>
 			<Button name="Закрыть" id="3">
 				<Type>CommandBarButton</Type>
 				<CommandName>Form.StandardCommand.Close</CommandName>
@@ -38,7 +48,7 @@
 			<Title formatted="false">
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Отметьте ящики, в которые уйдет приглашение. Ящики из реестра ФНС; где связь уже есть или приглашение ждет ответа, звать нельзя.</v8:content>
+					<v8:content>Отметьте ящики, в которые уйдет приглашение. Ящики из реестра ФНС; где связь уже есть или приглашение ждет ответа, звать нельзя. «Привязать» и «Разорвать связь» работают с отмеченным ящиком (если отмечено несколько - со строкой под курсором; без отметок - тоже с ней): привязать - сделать ящик рабочим, туда уходят документы; разорвать - снять лишнюю связь или отозвать приглашение.</v8:content>
 				</v8:item>
 			</Title>
 			<ContextMenu name="ПояснениеКонтекстноеМеню" id="6"/>
@@ -119,6 +129,24 @@
 					<ContextMenu name="ЯщикиАдресКонтекстноеМеню" id="31"/>
 					<ExtendedTooltip name="ЯщикиАдресРасширеннаяПодсказка" id="32"/>
 				</LabelField>
+				<CheckBoxField name="ЯщикиПривязан" id="62">
+					<DataPath>Ящики.Привязан</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Привязан</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Рабочий адрес контрагента: документы уходят в этот ящик</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ContextMenu name="ЯщикиПривязанКонтекстноеМеню" id="63"/>
+					<ExtendedTooltip name="ЯщикиПривязанРасширеннаяПодсказка" id="64"/>
+				</CheckBoxField>
 				<LabelField name="ЯщикиСостояние" id="33">
 					<DataPath>Ящики.Состояние</DataPath>
 					<Title>
@@ -231,6 +259,11 @@
 						<v8:Type>xs:boolean</v8:Type>
 					</Type>
 				</Column>
+				<Column name="Привязан" id="61">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
 			</Columns>
 		</Attribute>
 		<Attribute name="Итог" id="50">
@@ -273,6 +306,36 @@
 				</v8:item>
 			</Title>
 			<Action>ПригласитьВыполнить</Action>
+		</Command>
+		<Command name="Привязать" id="65">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Привязать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сделать ящик текущей строки рабочим адресом контрагента - туда пойдут документы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПривязатьВыполнить</Action>
+		</Command>
+		<Command name="РазорватьСвязь" id="66">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Разорвать связь</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Разорвать связь с ящиком текущей строки у оператора или отозвать приглашение, которое ждет ответа</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>РазорватьСвязьВыполнить</Action>
 		</Command>
 	</Commands>
 	<Parameters>
