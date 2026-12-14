@@ -227,6 +227,17 @@
 												</Title>
 												<ExtendedTooltip name="КнОткрытьНаСайтеРасширеннаяПодсказка" id="134"/>
 											</Button>
+											<Button name="КнОткрытьМЧДФНС" id="901">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ОткрытьМЧДФНС</CommandName>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>МЧД на сайте ФНС</v8:content>
+													</v8:item>
+												</Title>
+												<ExtendedTooltip name="КнОткрытьМЧДФНСРасширеннаяПодсказка" id="902"/>
+											</Button>
 											<Button name="КнОтправить" id="1">
 												<Type>CommandBarButton</Type>
 												<CommandName>Form.Command.ОтправитьДокумент</CommandName>
@@ -1579,6 +1590,21 @@
 				</v8:item>
 			</ToolTip>
 			<Action>ОткрытьНаСайте</Action>
+		</Command>
+		<Command name="ОткрытьМЧДФНС" id="903">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>МЧД на сайте ФНС</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Информация о МЧД выбранной отправки на сайте ФНС</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьМЧДФНС</Action>
 		</Command>
 		<Command name="АннулироватьОтправку" id="139">
 			<Title>

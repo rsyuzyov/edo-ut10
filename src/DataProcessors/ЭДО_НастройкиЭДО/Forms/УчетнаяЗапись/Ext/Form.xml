@@ -298,6 +298,20 @@
 					<CommandName>Form.Command.ПроверитьМЧД</CommandName>
 					<ExtendedTooltip name="ПроверитьМЧДРасширеннаяПодсказка" id="83"/>
 				</Button>
+				<LabelDecoration name="МЧДНаСайтеФНС" id="901">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Информация о МЧД на сайте ФНС</v8:content>
+						</v8:item>
+					</Title>
+					<Hyperlink>true</Hyperlink>
+					<ContextMenu name="МЧДНаСайтеФНСКонтекстноеМеню" id="902"/>
+					<ExtendedTooltip name="МЧДНаСайтеФНСРасширеннаяПодсказка" id="903"/>
+					<Events>
+						<Event name="Click">МЧДНаСайтеФНСНажатие</Event>
+					</Events>
+				</LabelDecoration>
 				<InputField name="ДатаМЧД" id="51">
 					<DataPath>ДатаМЧД</DataPath>
 					<Title>
